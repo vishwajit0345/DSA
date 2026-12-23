@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/vishwajit0345/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/vishwajit0345/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/vishwajit0345/DSA/tree/master/1143-longest-common-subsequence) |
+| [2262-total-appeal-of-a-string](https://github.com/vishwajit0345/DSA/tree/master/2262-total-appeal-of-a-string) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/vishwajit0345/DSA/tree/master/0038-count-and-say) |
 | [0516-longest-palindromic-subsequence](https://github.com/vishwajit0345/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/vishwajit0345/DSA/tree/master/1143-longest-common-subsequence) |
+| [2262-total-appeal-of-a-string](https://github.com/vishwajit0345/DSA/tree/master/2262-total-appeal-of-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/vishwajit0345/DSA/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/vishwajit0345/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [2262-total-appeal-of-a-string](https://github.com/vishwajit0345/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/vishwajit0345/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
